@@ -1,0 +1,1 @@
+This is an article on how to open the cottage
